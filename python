@@ -1,0 +1,18 @@
+def get_kandivali_summary():
+    suburb_data = {
+        "Name": "Kandivali",
+        "District": "Mumbai Suburban",
+        "Major_Roads": ["Western Express Highway", "Link Road"],
+        "Metro_Stations": ["Kandivali West", "Poisar", "Akurli"],
+        "Historical_Fact": "Hosts one of the oldest industrial plants in Mumbai (Mahindra)."
+    }
+
+    print(f"--- Quick Fact Sheet: {suburb_data['Name']} ---")
+    for key, value in suburb_data.items():
+        if isinstance(value, list):
+            print(f"{key:15}: {', '.join(value)}")
+        else:
+            print(f"{key:15}: {value}")
+
+if __name__ == "__main__":
+    get_kandivali_summary()
